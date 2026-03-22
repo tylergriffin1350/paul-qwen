@@ -1,0 +1,35 @@
+{
+  "name": "paul-qwen",
+  "version": "1.0.0",
+  "description": "Plan-Apply-Unify Loop - A structured AI-assisted development framework for Qwen CLI",
+  "bin": {
+    "paul-qwen": "./bin/install.js"
+  },
+  "files": [
+    "bin",
+    "commands",
+    "paul-framework"
+  ],
+  "keywords": [
+    "qwen",
+    "qwen-cli",
+    "ai",
+    "planning",
+    "structured-development",
+    "paul",
+    "plan-apply-unify"
+  ],
+  "author": "tyler1350",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tyler1350/paul-qwen.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tyler1350/paul-qwen/issues"
+  },
+  "homepage": "https://github.com/tyler1350/paul-qwen#readme",
+  "engines": {
+    "node": ">=16.7.0"
+  }
+}
